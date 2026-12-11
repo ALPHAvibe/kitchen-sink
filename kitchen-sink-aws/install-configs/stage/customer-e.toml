@@ -1,0 +1,25 @@
+# install
+name = "Customer E"
+app_branch = "tag-release"
+approval_option = "approve-all"
+
+[labels]
+mode = "on_tag_prefix"
+
+[telemetry]
+enabled = false
+
+[aws_account]
+region = "us-east-1"
+
+[[inputs]]
+debug_mode = "false"
+
+[[inputs]]
+domain = "stage.nuon.run"
+
+[component_toggles]
+audit_log_exporter = false
+tictactoe = false
+otel_collector = false
+otel_agent = false
